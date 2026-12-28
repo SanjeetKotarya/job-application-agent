@@ -15,10 +15,10 @@ flowchart LR
     Web --> Match["Resume Match flow"]
     Match --> Retrieval["Local resume evidence retrieval"]
     Coordinator --> Gemini["Gemini provider"]
-    Match -. selected excerpts after explicit consent .-> Gemini
+    Match -->|selected excerpts after explicit consent| Gemini
     MCPClient["MCP client"] --> MCP["Local stdio MCP server"]
     MCP --> Tools["Job analysis and resume matching tools"]
-    Tools -. matching only after consent .-> Gemini
+    Tools -->|matching after consent| Gemini
 ```
 
 Resume content is sent to Gemini only when the user explicitly consents for
