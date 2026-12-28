@@ -107,3 +107,5 @@
   requests.
 - Clarified that the public repository is for independent local installations,
   added clone/setup guidance, and added the MIT license selected by the owner.
+- Added a GitHub Actions workflow to run the local test suite on pushes and
+  pull requests without provider credentials.

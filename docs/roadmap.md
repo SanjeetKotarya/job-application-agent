@@ -17,13 +17,19 @@ Keep this roadmap updated as work is completed or priorities change.
   only after explicit consent. It validates citation IDs and does not persist
   match inputs or results.
 - The evaluation framework, cache, and chat history are local features. The
-  README documents an offline resume-retrieval baseline and one end-to-end
-  Gemini matching run; neither is a real-world performance estimate, and the
-  LLM judge has not been validated against human scores for resume matching.
--   This is a single-user, loopback-only development app. Chat, tracker, cache, and
-  evaluation databases contain plaintext data. The Docker configuration also
-  binds only to loopback; containerization does not make the app safe for public
-  exposure in its current configuration.
+  README documents the offline resume-retrieval baseline and end-to-end Gemini
+  evaluations on the original 60-case set and the separate 12-case
+  experience-level set. The latest strict scores were 56/60 and 11/12; these
+  synthetic cases also informed prompt development, so they are not held-out
+  estimates. The LLM judge has not been validated against human scores for
+  resume matching.
+- The source repository is public under MIT for independent local use. Each
+  app instance remains single-user and bound to loopback, not a shared public
+  service. Chat, tracker, cache, and evaluation databases contain plaintext
+  data. The Docker configuration also binds only to loopback; containerization
+  does not make the app safe for public exposure in its current configuration.
+- A GitHub Actions workflow runs the test suite on pushes and pull requests;
+  it does not require provider credentials or make Gemini calls.
 
 ### Proposed future architecture
 

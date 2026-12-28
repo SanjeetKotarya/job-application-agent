@@ -1,5 +1,7 @@
 # AI Job Application Agent
 
+[![Tests](https://github.com/SanjeetKotarya/job-application-agent/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/SanjeetKotarya/job-application-agent/actions/workflows/tests.yml)
+
 A local, single-user job-application assistant built with Google ADK and
 Gemini. It helps analyze job descriptions, review resumes, prepare for
 interviews, and plan career next steps.
