@@ -5,6 +5,8 @@
 A local, single-user job-application assistant built with Google ADK and
 Gemini. It helps analyze job descriptions, review resumes, prepare for
 interviews, and plan career next steps.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ee6f31a0-2aea-40b3-a33f-ef6a67f3e594" />
+
 
 ## Architecture
 
