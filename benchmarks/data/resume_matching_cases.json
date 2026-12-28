@@ -1,0 +1,482 @@
+[
+  {
+    "case_id": "EXACT-01",
+    "category": "exact_skill",
+    "job_requirement": "Production Python programming experience is required.",
+    "resume_pages": ["Frontend developer using TypeScript and CSS.", "Built Python data services and maintained their unit tests."],
+    "evidence_passages": [{"page": 2, "text": "Built Python data services and maintained their unit tests.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "EXACT-02",
+    "category": "exact_skill",
+    "job_requirement": "Experience developing C++ applications is required.",
+    "resume_pages": ["Designed C++17 components for an embedded telemetry application.", "Wrote project documentation and release notes."],
+    "evidence_passages": [{"page": 1, "text": "Designed C++17 components for an embedded telemetry application.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "EXACT-03",
+    "category": "exact_skill",
+    "job_requirement": "The engineer must have professional experience with Java.",
+    "resume_pages": ["Maintained Java payment services and reviewed production changes.", "Created dashboards for support teams."],
+    "evidence_passages": [{"page": 1, "text": "Maintained Java payment services and reviewed production changes.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "EXACT-04",
+    "category": "exact_skill",
+    "job_requirement": "Hands-on Go (Golang) development experience is required.",
+    "resume_pages": ["Implemented Go (Golang) APIs for an internal inventory service.", "Coordinated monthly release planning."],
+    "evidence_passages": [{"page": 1, "text": "Implemented Go (Golang) APIs for an internal inventory service.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "EXACT-05",
+    "category": "exact_skill",
+    "job_requirement": "Experience deploying workloads to AWS Lambda is required.",
+    "resume_pages": ["Configured AWS Lambda functions and monitored their production alarms.", "Prepared onboarding guides for new developers."],
+    "evidence_passages": [{"page": 1, "text": "Configured AWS Lambda functions and monitored their production alarms.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "EXACT-06",
+    "category": "exact_skill",
+    "job_requirement": "Production Kubernetes operations experience is required.",
+    "resume_pages": ["Operated Kubernetes workloads and investigated failed deployments.", "Built a small Vue interface for service owners."],
+    "evidence_passages": [{"page": 1, "text": "Operated Kubernetes workloads and investigated failed deployments.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "EXACT-07",
+    "category": "exact_skill",
+    "job_requirement": "Strong PostgreSQL query and schema experience is required.",
+    "resume_pages": ["Designed PostgreSQL schemas and improved slow SQL queries.", "Helped organize sprint reviews."],
+    "evidence_passages": [{"page": 1, "text": "Designed PostgreSQL schemas and improved slow SQL queries.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "EXACT-08",
+    "category": "exact_skill",
+    "job_requirement": "Experience authoring Terraform infrastructure is required.",
+    "resume_pages": ["Created Terraform modules for repeatable cloud environments.", "Provided application support during business hours."],
+    "evidence_passages": [{"page": 1, "text": "Created Terraform modules for repeatable cloud environments.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "EXACT-09",
+    "category": "exact_skill",
+    "job_requirement": "Professional React development experience is required.",
+    "resume_pages": ["Built React dashboards with accessible reusable components.", "Maintained several Linux build scripts."],
+    "evidence_passages": [{"page": 1, "text": "Built React dashboards with accessible reusable components.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "EXACT-10",
+    "category": "exact_skill",
+    "job_requirement": "Practical PyTorch model-development experience is required.",
+    "resume_pages": ["Trained image classifiers with PyTorch and compared validation results.", "Presented project outcomes to a student group."],
+    "evidence_passages": [{"page": 1, "text": "Trained image classifiers with PyTorch and compared validation results.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "ALIAS-01",
+    "category": "semantic_alias",
+    "job_requirement": "Experience designing REST APIs is required.",
+    "resume_pages": ["Designed RESTful endpoints for a customer-support application.", "Documented the team's incident process."],
+    "evidence_passages": [{"page": 1, "text": "Designed RESTful endpoints for a customer-support application.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "ALIAS-02",
+    "category": "semantic_alias",
+    "job_requirement": "Experience building continuous integration and delivery pipelines is required.",
+    "resume_pages": ["Set up CI/CD pipelines to test and publish application releases.", "Helped migrate a help-center knowledge base."],
+    "evidence_passages": [{"page": 1, "text": "Set up CI/CD pipelines to test and publish application releases.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "ALIAS-03",
+    "category": "semantic_alias",
+    "job_requirement": "Experience with extract-transform-load (ETL) data workflows is required.",
+    "resume_pages": ["Built ETL jobs that cleaned and loaded daily sales data.", "Rotated as a mentor for new analysts."],
+    "evidence_passages": [{"page": 1, "text": "Built ETL jobs that cleaned and loaded daily sales data.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "ALIAS-04",
+    "category": "semantic_alias",
+    "job_requirement": "Experience with natural language processing is required.",
+    "resume_pages": ["Applied NLP methods to categorize short customer messages.", "Maintained the team's design-system documentation."],
+    "evidence_passages": [{"page": 1, "text": "Applied NLP methods to categorize short customer messages.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "ALIAS-05",
+    "category": "semantic_alias",
+    "job_requirement": "Experience developing large language model applications is preferred.",
+    "resume_pages": ["Built a small LLM assistant that summarized synthetic product manuals.", "Reviewed accessibility issues in a web application."],
+    "evidence_passages": [{"page": 1, "text": "Built a small LLM assistant that summarized synthetic product manuals.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "ALIAS-06",
+    "category": "semantic_alias",
+    "job_requirement": "Experience with relational database design is required.",
+    "resume_pages": ["Designed normalized tables and indexes for a relational database.", "Created weekly project status reports."],
+    "evidence_passages": [{"page": 1, "text": "Designed normalized tables and indexes for a relational database.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "ALIAS-07",
+    "category": "semantic_alias",
+    "job_requirement": "Experience administering containerized application deployments is required.",
+    "resume_pages": ["Packaged services as Docker containers and deployed them to a test cluster.", "Worked with a designer on interface copy."],
+    "evidence_passages": [{"page": 1, "text": "Packaged services as Docker containers and deployed them to a test cluster.", "supports_requirement": true}],
+    "expected_status": "partially_supported"
+  },
+  {
+    "case_id": "ALIAS-08",
+    "category": "semantic_alias",
+    "job_requirement": "Experience implementing token-based authorization with OAuth 2.0 is required.",
+    "resume_pages": ["Implemented OAuth 2.0 token validation for partner API requests.", "Scheduled monthly knowledge-sharing sessions."],
+    "evidence_passages": [{"page": 1, "text": "Implemented OAuth 2.0 token validation for partner API requests.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "ALIAS-09",
+    "category": "semantic_alias",
+    "job_requirement": "Experience with site reliability engineering practices is required.",
+    "resume_pages": ["Joined the SRE rotation and wrote service-level objective alerts.", "Updated internal developer onboarding pages."],
+    "evidence_passages": [{"page": 1, "text": "Joined the SRE rotation and wrote service-level objective alerts.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "ALIAS-10",
+    "category": "semantic_alias",
+    "job_requirement": "Experience using machine learning to forecast demand is required.",
+    "resume_pages": ["Trained a demand-forecasting model and compared it with a seasonal baseline.", "Supported an internal documentation search."],
+    "evidence_passages": [{"page": 1, "text": "Trained a demand-forecasting model and compared it with a seasonal baseline.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "LIMIT-01",
+    "category": "limited_or_negative",
+    "job_requirement": "Production AWS deployment experience is required.",
+    "resume_pages": ["Completed a tutorial deploying a sample service to AWS; no production ownership.", "Maintained production services on an on-premises Linux server."],
+    "evidence_passages": [{"page": 1, "text": "Completed a tutorial deploying a sample service to AWS; no production ownership.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "LIMIT-02",
+    "category": "limited_or_negative",
+    "job_requirement": "Professional Java development experience is required.",
+    "resume_pages": ["Studied Java in a course but have not used it on a professional project.", "Built production services using Kotlin."],
+    "evidence_passages": [{"page": 1, "text": "Studied Java in a course but have not used it on a professional project.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "LIMIT-03",
+    "category": "limited_or_negative",
+    "job_requirement": "The candidate must have managed Kubernetes clusters in production.",
+    "resume_pages": ["Deployed a demo to a local Kubernetes cluster; cluster administration was not part of the work.", "Maintained a production PostgreSQL database."],
+    "evidence_passages": [{"page": 1, "text": "Deployed a demo to a local Kubernetes cluster; cluster administration was not part of the work.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "LIMIT-04",
+    "category": "limited_or_negative",
+    "job_requirement": "Advanced PyTorch model training is required.",
+    "resume_pages": ["Read PyTorch tutorials and ran a provided notebook without modifying the model.", "Built data pipelines using Python."],
+    "evidence_passages": [{"page": 1, "text": "Read PyTorch tutorials and ran a provided notebook without modifying the model.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "LIMIT-05",
+    "category": "limited_or_negative",
+    "job_requirement": "The role requires production Terraform experience.",
+    "resume_pages": ["Reviewed Terraform plans in a training lab; no infrastructure was applied.", "Configured production monitoring dashboards."],
+    "evidence_passages": [{"page": 1, "text": "Reviewed Terraform plans in a training lab; no infrastructure was applied.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "LIMIT-06",
+    "category": "limited_or_negative",
+    "job_requirement": "Production PostgreSQL administration experience is required.",
+    "resume_pages": ["Used PostgreSQL for a personal prototype, not for production operations.", "Administered production MySQL instances."],
+    "evidence_passages": [{"page": 1, "text": "Used PostgreSQL for a personal prototype, not for production operations.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "LIMIT-07",
+    "category": "limited_or_negative",
+    "job_requirement": "The candidate must have delivered React applications to production.",
+    "resume_pages": ["Built React components for a classroom exercise; no production delivery experience.", "Released a production Angular application."],
+    "evidence_passages": [{"page": 1, "text": "Built React components for a classroom exercise; no production delivery experience.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "LIMIT-08",
+    "category": "limited_or_negative",
+    "job_requirement": "Hands-on experience fine-tuning large language models is required.",
+    "resume_pages": ["Integrated a hosted language model API; did not train or fine-tune a model.", "Evaluated search relevance for a support portal."],
+    "evidence_passages": [{"page": 1, "text": "Integrated a hosted language model API; did not train or fine-tune a model.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "LIMIT-09",
+    "category": "limited_or_negative",
+    "job_requirement": "The role requires independently designing distributed systems.",
+    "resume_pages": ["Contributed small changes to a distributed service under close guidance.", "Owned the design of a single-process reporting tool."],
+    "evidence_passages": [{"page": 1, "text": "Contributed small changes to a distributed service under close guidance.", "supports_requirement": true}],
+    "expected_status": "partially_supported"
+  },
+  {
+    "case_id": "LIMIT-10",
+    "category": "limited_or_negative",
+    "job_requirement": "Professional C++ development is required.",
+    "resume_pages": ["Completed one C++ assignment in a university course.", "Developed production features using Rust."],
+    "evidence_passages": [{"page": 1, "text": "Completed one C++ assignment in a university course.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "NEAR-01",
+    "category": "near_miss",
+    "job_requirement": "Professional Java development experience is required.",
+    "resume_pages": ["Built browser applications in JavaScript; no Java development is listed.", "Created page layouts with HTML and CSS."],
+    "evidence_passages": [{"page": 1, "text": "Built browser applications in JavaScript; no Java development is listed.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "NEAR-02",
+    "category": "near_miss",
+    "job_requirement": "Experience building web interfaces with React is required.",
+    "resume_pages": ["Built a mobile application with React Native; no web React work is listed.", "Maintained a web API written in Python."],
+    "evidence_passages": [{"page": 1, "text": "Built a mobile application with React Native; no web React work is listed.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "NEAR-03",
+    "category": "near_miss",
+    "job_requirement": "Experience deploying services to AWS is required.",
+    "resume_pages": ["Deployed application services to Microsoft Azure and maintained Azure storage.", "Wrote SQL reports for product teams."],
+    "evidence_passages": [{"page": 1, "text": "Deployed application services to Microsoft Azure and maintained Azure storage.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "NEAR-04",
+    "category": "near_miss",
+    "job_requirement": "Experience developing in C++ is required.",
+    "resume_pages": ["Maintained C# services and built ASP.NET APIs; no C++ work is listed.", "Reviewed frontend pull requests."],
+    "evidence_passages": [{"page": 1, "text": "Maintained C# services and built ASP.NET APIs; no C++ work is listed.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "NEAR-05",
+    "category": "near_miss",
+    "job_requirement": "Professional experience operating Docker containers is required.",
+    "resume_pages": ["Used Podman to package and run development containers; no Docker work is listed.", "Maintained Linux shell scripts."],
+    "evidence_passages": [{"page": 1, "text": "Used Podman to package and run development containers; no Docker work is listed.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "NEAR-06",
+    "category": "near_miss",
+    "job_requirement": "Experience creating machine-learning models with PyTorch is required.",
+    "resume_pages": ["Built classification models with scikit-learn; PyTorch is not listed.", "Prepared labeled product data for analysis."],
+    "evidence_passages": [{"page": 1, "text": "Built classification models with scikit-learn; PyTorch is not listed.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "NEAR-07",
+    "category": "near_miss",
+    "job_requirement": "Experience managing PostgreSQL databases is required.",
+    "resume_pages": ["Managed MariaDB instances and tuned their indexes; PostgreSQL is not listed.", "Created monitoring alerts for database availability."],
+    "evidence_passages": [{"page": 1, "text": "Managed MariaDB instances and tuned their indexes; PostgreSQL is not listed.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "NEAR-08",
+    "category": "near_miss",
+    "job_requirement": "Professional Go programming experience is required.",
+    "resume_pages": ["Developed production services with Rust; Go is not listed.", "Designed JSON interfaces between services."],
+    "evidence_passages": [{"page": 1, "text": "Developed production services with Rust; Go is not listed.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "NEAR-09",
+    "category": "near_miss",
+    "job_requirement": "Experience using Terraform for infrastructure as code is required.",
+    "resume_pages": ["Used Ansible playbooks to configure test servers; Terraform is not listed.", "Documented the release checklist."],
+    "evidence_passages": [{"page": 1, "text": "Used Ansible playbooks to configure test servers; Terraform is not listed.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "NEAR-10",
+    "category": "near_miss",
+    "job_requirement": "Experience with relational SQL databases is required.",
+    "resume_pages": ["Stored event data in MongoDB and queried it with aggregation pipelines.", "Built a small HTTP service in Node.js."],
+    "evidence_passages": [{"page": 1, "text": "Stored event data in MongoDB and queried it with aggregation pipelines.", "supports_requirement": false}],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "ABSENT-01",
+    "category": "no_evidence",
+    "job_requirement": "Experience administering Redis in production is required.",
+    "resume_pages": ["Built Python APIs for an internal reporting service.", "Wrote tests and documented deployment steps."],
+    "evidence_passages": [],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "ABSENT-02",
+    "category": "no_evidence",
+    "job_requirement": "Professional Scala development experience is required.",
+    "resume_pages": ["Maintained Java services and reviewed code changes.", "Created monitoring dashboards for operations."],
+    "evidence_passages": [],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "ABSENT-03",
+    "category": "no_evidence",
+    "job_requirement": "Experience developing iOS applications with Swift is required.",
+    "resume_pages": ["Designed responsive web pages with HTML and CSS.", "Built a backend API using Python."],
+    "evidence_passages": [],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "ABSENT-04",
+    "category": "no_evidence",
+    "job_requirement": "Experience with Apache Kafka operations is required.",
+    "resume_pages": ["Prepared daily data extracts for the finance team.", "Created SQL queries for a reporting dashboard."],
+    "evidence_passages": [],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "ABSENT-05",
+    "category": "no_evidence",
+    "job_requirement": "Experience managing Snowflake data warehouses is required.",
+    "resume_pages": ["Built internal tools for tracking inventory.", "Automated weekly spreadsheet cleanup."],
+    "evidence_passages": [],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "ABSENT-06",
+    "category": "no_evidence",
+    "job_requirement": "Experience operating OpenShift clusters is required.",
+    "resume_pages": ["Supported a small Flask service and wrote its API tests.", "Helped maintain application documentation."],
+    "evidence_passages": [],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "ABSENT-07",
+    "category": "no_evidence",
+    "job_requirement": "Professional Ruby on Rails experience is required.",
+    "resume_pages": ["Built a web service in Go and documented its endpoints.", "Reviewed design mockups with the product team."],
+    "evidence_passages": [],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "ABSENT-08",
+    "category": "no_evidence",
+    "job_requirement": "Experience with GPU kernel development using CUDA is required.",
+    "resume_pages": ["Created Python scripts to validate incoming data.", "Maintained a set of SQL reports."],
+    "evidence_passages": [],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "ABSENT-09",
+    "category": "no_evidence",
+    "job_requirement": "Experience configuring Istio service meshes is required.",
+    "resume_pages": ["Maintained a REST API and its integration tests.", "Coordinated release notes for a web application."],
+    "evidence_passages": [],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "ABSENT-10",
+    "category": "no_evidence",
+    "job_requirement": "Experience building applications with Elixir is required.",
+    "resume_pages": ["Built internal dashboards with React and TypeScript.", "Prepared customer-support knowledge articles."],
+    "evidence_passages": [],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "CONTEXT-01",
+    "category": "context_and_page",
+    "job_requirement": "Experience improving API response performance is required.",
+    "resume_pages": ["Software engineer with a background in internal tools.", "Reduced API p95 latency by adding database indexes and request caching."],
+    "evidence_passages": [{"page": 2, "text": "Reduced API p95 latency by adding database indexes and request caching.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "CONTEXT-02",
+    "category": "context_and_page",
+    "job_requirement": "Experience mentoring junior software developers is preferred.",
+    "resume_pages": ["Backend engineer working on internal billing services.", "Mentored two junior developers through code reviews and onboarding."],
+    "evidence_passages": [{"page": 2, "text": "Mentored two junior developers through code reviews and onboarding.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "CONTEXT-03",
+    "category": "context_and_page",
+    "job_requirement": "Experience creating automated test suites is required.",
+    "resume_pages": ["Application developer for a scheduling product.", "Added automated integration tests for the booking and cancellation workflows."],
+    "evidence_passages": [{"page": 2, "text": "Added automated integration tests for the booking and cancellation workflows.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "CONTEXT-04",
+    "category": "context_and_page",
+    "job_requirement": "Experience analyzing product usage metrics is preferred.",
+    "resume_pages": ["Worked on a subscription-management application.", "Analyzed product usage metrics and presented activation trends to the team."],
+    "evidence_passages": [{"page": 2, "text": "Analyzed product usage metrics and presented activation trends to the team.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "CONTEXT-05",
+    "category": "context_and_page",
+    "job_requirement": "Experience writing technical documentation for APIs is required.",
+    "resume_pages": ["Software engineer on a logistics platform.", "Wrote API reference pages and examples for external integrators."],
+    "evidence_passages": [{"page": 2, "text": "Wrote API reference pages and examples for external integrators.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "CONTEXT-06",
+    "category": "context_and_page",
+    "job_requirement": "Experience handling production incidents is required.",
+    "resume_pages": ["Built monitoring dashboards for a small service team.", "Participated in production incident response and documented follow-up actions."],
+    "evidence_passages": [{"page": 2, "text": "Participated in production incident response and documented follow-up actions.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "CONTEXT-07",
+    "category": "context_and_page",
+    "job_requirement": "Experience coordinating with product and design teams is preferred.",
+    "resume_pages": ["Developer on a customer onboarding application.", "Worked with product and design partners to refine onboarding flows."],
+    "evidence_passages": [{"page": 2, "text": "Worked with product and design partners to refine onboarding flows.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "CONTEXT-08",
+    "category": "context_and_page",
+    "job_requirement": "Experience automating repetitive operational tasks is required.",
+    "resume_pages": ["Supported a team responsible for monthly account reconciliation.", "Automated repetitive reconciliation checks with Python scripts."],
+    "evidence_passages": [{"page": 2, "text": "Automated repetitive reconciliation checks with Python scripts.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "CONTEXT-09",
+    "category": "context_and_page",
+    "job_requirement": "Experience leading a software project from design to release is required.",
+    "resume_pages": ["Helped maintain an existing reporting dashboard.", "Led a small feature from design review through implementation, testing, and release."],
+    "evidence_passages": [{"page": 2, "text": "Led a small feature from design review through implementation, testing, and release.", "supports_requirement": true}],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "CONTEXT-10",
+    "category": "context_and_page",
+    "job_requirement": "Experience investigating and fixing software defects is required.",
+    "resume_pages": ["Software developer on an internal workflow tool.", "Investigated production defects, identified root causes, and shipped fixes."],
+    "evidence_passages": [{"page": 2, "text": "Investigated production defects, identified root causes, and shipped fixes.", "supports_requirement": true}],
+    "expected_status": "supported"
+  }
+]

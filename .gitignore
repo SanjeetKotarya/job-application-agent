@@ -1,0 +1,14 @@
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+.adk/
+*.pdf
+/resumes/
+/For becoming an AI Engineer in 2027.txt

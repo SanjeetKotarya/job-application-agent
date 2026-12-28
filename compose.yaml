@@ -1,0 +1,38 @@
+services:
+  app:
+    build:
+      context: .
+      target: runtime
+    init: true
+    ports:
+      - "127.0.0.1:${HOST_PORT:-8000}:8000"
+    env_file:
+      - path: ./job_agent/.env
+        required: false
+    environment:
+      TRUST_DOCKER_GATEWAY: "1"
+    volumes:
+      - app-data:/app/.cache
+      - model-cache:/model-cache
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=3)"
+      interval: 30s
+      timeout: 5s
+      start_period: 90s
+      retries: 3
+
+volumes:
+  app-data:
+  model-cache:

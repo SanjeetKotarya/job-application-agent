@@ -1,0 +1,194 @@
+[
+  {
+    "case_id": "BOUNDARY-01",
+    "category": "experience_level_boundary",
+    "job_requirement": "Hands-on production deployment and operational ownership of AWS services is required.",
+    "resume_pages": [
+      "In a guided tutorial, deployed a sample web app to an AWS sandbox; did not own production services."
+    ],
+    "evidence_passages": [
+      {
+        "page": 1,
+        "text": "In a guided tutorial, deployed a sample web app to an AWS sandbox; did not own production services.",
+        "supports_requirement": false
+      }
+    ],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "BOUNDARY-02",
+    "category": "experience_level_boundary",
+    "job_requirement": "Advanced PyTorch model training experience is required.",
+    "resume_pages": [
+      "Completed a deep-learning course by running the supplied PyTorch notebook; did not modify the model architecture or tune training."
+    ],
+    "evidence_passages": [
+      {
+        "page": 1,
+        "text": "Completed a deep-learning course by running the supplied PyTorch notebook; did not modify the model architecture or tune training.",
+        "supports_requirement": false
+      }
+    ],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "BOUNDARY-03",
+    "category": "experience_level_boundary",
+    "job_requirement": "Production Terraform authoring and apply experience is required.",
+    "resume_pages": [
+      "Reviewed a Terraform plan in a simulated lab; did not author configuration or apply infrastructure changes."
+    ],
+    "evidence_passages": [
+      {
+        "page": 1,
+        "text": "Reviewed a Terraform plan in a simulated lab; did not author configuration or apply infrastructure changes.",
+        "supports_requirement": false
+      }
+    ],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "BOUNDARY-04",
+    "category": "experience_level_boundary",
+    "job_requirement": "Basic familiarity with AWS Lambda is preferred; a completed guided lab is sufficient.",
+    "resume_pages": [
+      "Completed a guided AWS Lambda lab, configured a sample function, and inspected its logs."
+    ],
+    "evidence_passages": [
+      {
+        "page": 1,
+        "text": "Completed a guided AWS Lambda lab, configured a sample function, and inspected its logs.",
+        "supports_requirement": true
+      }
+    ],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "BOUNDARY-05",
+    "category": "experience_level_boundary",
+    "job_requirement": "Basic familiarity with Java is useful; academic exercises are acceptable.",
+    "resume_pages": [
+      "Completed coursework in Java and wrote small console programs for class assignments."
+    ],
+    "evidence_passages": [
+      {
+        "page": 1,
+        "text": "Completed coursework in Java and wrote small console programs for class assignments.",
+        "supports_requirement": true
+      }
+    ],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "BOUNDARY-06",
+    "category": "experience_level_boundary",
+    "job_requirement": "Some familiarity with Kubernetes is a plus; local or course-lab deployments are relevant.",
+    "resume_pages": [
+      "Used Minikube in a course lab to edit a Deployment manifest and run a demo web service."
+    ],
+    "evidence_passages": [
+      {
+        "page": 1,
+        "text": "Used Minikube in a course lab to edit a Deployment manifest and run a demo web service.",
+        "supports_requirement": true
+      }
+    ],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "BOUNDARY-07",
+    "category": "experience_level_boundary",
+    "job_requirement": "Delivering React applications to production is required.",
+    "resume_pages": [
+      "Built React components for a classroom exercise; no customer-facing release experience."
+    ],
+    "evidence_passages": [
+      {
+        "page": 1,
+        "text": "Built React components for a classroom exercise; no customer-facing release experience.",
+        "supports_requirement": false
+      }
+    ],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "BOUNDARY-08",
+    "category": "experience_level_boundary",
+    "job_requirement": "The role requires independently designing distributed systems.",
+    "resume_pages": [
+      "Contributed small changes to a distributed service under close guidance; did not own system architecture."
+    ],
+    "evidence_passages": [
+      {
+        "page": 1,
+        "text": "Contributed small changes to a distributed service under close guidance; did not own system architecture.",
+        "supports_requirement": true
+      }
+    ],
+    "expected_status": "partially_supported"
+  },
+  {
+    "case_id": "BOUNDARY-09",
+    "category": "experience_level_boundary",
+    "job_requirement": "Advanced SQL performance tuning across high-volume workloads is required.",
+    "resume_pages": [
+      "Completed coursework on query optimization by following instructor-provided examples; no independent workload tuning."
+    ],
+    "evidence_passages": [
+      {
+        "page": 1,
+        "text": "Completed coursework on query optimization by following instructor-provided examples; no independent workload tuning.",
+        "supports_requirement": false
+      }
+    ],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "BOUNDARY-10",
+    "category": "experience_level_boundary",
+    "job_requirement": "Professional C++ development experience is required.",
+    "resume_pages": [
+      "Completed one C++ assignment as part of university coursework; no C++ software development outside that assignment."
+    ],
+    "evidence_passages": [
+      {
+        "page": 1,
+        "text": "Completed one C++ assignment as part of university coursework; no C++ software development outside that assignment.",
+        "supports_requirement": false
+      }
+    ],
+    "expected_status": "not_found"
+  },
+  {
+    "case_id": "BOUNDARY-11",
+    "category": "experience_level_boundary",
+    "job_requirement": "Basic familiarity with GitHub Actions is a plus; workshop experience is enough.",
+    "resume_pages": [
+      "Built a simple GitHub Actions workflow in a workshop to run tests on a sample repository."
+    ],
+    "evidence_passages": [
+      {
+        "page": 1,
+        "text": "Built a simple GitHub Actions workflow in a workshop to run tests on a sample repository.",
+        "supports_requirement": true
+      }
+    ],
+    "expected_status": "supported"
+  },
+  {
+    "case_id": "BOUNDARY-12",
+    "category": "experience_level_boundary",
+    "job_requirement": "Direct production incident response and on-call remediation experience is required.",
+    "resume_pages": [
+      "Shadowed a production incident review as an observer; had no on-call responsibility and made no remediation changes."
+    ],
+    "evidence_passages": [
+      {
+        "page": 1,
+        "text": "Shadowed a production incident review as an observer; had no on-call responsibility and made no remediation changes.",
+        "supports_requirement": false
+      }
+    ],
+    "expected_status": "not_found"
+  }
+]
